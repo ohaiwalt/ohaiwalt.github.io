@@ -12,19 +12,19 @@
   <meta property="og:type" content="{{ if .IsPage }}article{{ else }}website{{ end }}">
   <meta property="og:url" content="{{ .Permalink }}">
   <meta property="og:image" content="{{ site.Params.photo | absURL }}">
-  <meta name="theme-color" content="#f7a08c" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#1c1838" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#e3e4e1" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#191b1b" media="(prefers-color-scheme: dark)">
   {{- with site.Home.OutputFormats.Get "rss" }}
   <link rel="alternate" type="application/rss+xml" title="{{ site.Title }}" href="{{ .Permalink }}">
   {{- end }}
   <link rel="icon" href="{{ "favicon.svg" | relURL }}" type="image/svg+xml">
-  <link rel="preload" href="{{ "fonts/literata.woff2" | relURL }}" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="{{ "fonts/familjen-grotesk.woff2" | relURL }}" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="{{ "fonts/barlow-400-normal.woff2" | relURL }}" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="{{ "fonts/barlow-600-normal.woff2" | relURL }}" as="font" type="font/woff2" crossorigin>
   {{- with resources.Get "css/main.css" | minify | fingerprint }}
   <link rel="stylesheet" href="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}">
   {{- end }}
 </head>
-<body{{ if .IsHome }} class="home"{{ end }}>
+<body>
   <a class="skip" href="#main">Skip to content</a>
   <header class="site-header">
     <a class="wordmark" href="{{ site.Home.RelPermalink }}">{{ site.Title }}</a>
@@ -39,18 +39,15 @@
     {{ block "main" . }}{{ end }}
   </main>
   <footer class="site-footer">
-    <div class="wrap">
-      <p>{{ site.Params.author }}</p>
-      <ul>
-        {{- range site.Params.social }}
-        <li><a href="{{ .url }}" rel="me">{{ .name }}</a></li>
-        {{- end }}
-        <li><a href="mailto:{{ site.Params.email }}">Email</a></li>
-        {{- with site.Home.OutputFormats.Get "rss" }}
-        <li><a href="{{ .RelPermalink }}">RSS</a></li>
-        {{- end }}
-      </ul>
-    </div>
+    <ul>
+      {{- range site.Params.social }}
+      <li><a href="{{ .url }}" rel="me">{{ .name }}</a></li>
+      {{- end }}
+      <li><a href="mailto:{{ site.Params.email }}">Email</a></li>
+      {{- with site.Home.OutputFormats.Get "rss" }}
+      <li><a href="{{ .RelPermalink }}">RSS</a></li>
+      {{- end }}
+    </ul>
   </footer>
 </body>
 </html>

@@ -1,7 +1,7 @@
 {{ define "main" }}
 {{- $isPost := eq .Section "blog" }}
 {{- if and $isPost .Date.IsZero }}{{ errorf "%s has no date. Add one like: date = 2026-01-31T09:00:00-05:00" .File.Path }}{{ end }}
-<article class="wrap">
+<article class="page">
   <h1>{{ .Title }}</h1>
   {{- if $isPost }}
   {{ partial "post-meta.html" . }}
@@ -22,7 +22,7 @@
   {{- if and $isPost (or .PrevInSection .NextInSection) }}
   <nav class="neighbours" aria-label="More posts">
     {{ with .PrevInSection }}<a href="{{ .RelPermalink }}"><span>Older</span>{{ .Title }}</a>{{ end }}
-    {{ with .NextInSection }}<a class="next" href="{{ .RelPermalink }}"><span>Newer</span>{{ .Title }}</a>{{ end }}
+    {{ with .NextInSection }}<a href="{{ .RelPermalink }}"><span>Newer</span>{{ .Title }}</a>{{ end }}
   </nav>
   {{- end }}
 </article>
