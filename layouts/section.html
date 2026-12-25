@@ -1,0 +1,11 @@
+{{ define "main" }}
+<div class="intro"><h1>{{ .Title }}</h1></div>
+{{- $pager := .Paginate .RegularPages }}
+{{ partial "post-list.html" $pager.Pages }}
+{{- if gt $pager.TotalPages 1 }}
+<nav class="neighbours" aria-label="Pages">
+  {{ with $pager.Prev }}<a href="{{ .URL }}">Newer posts</a>{{ end }}
+  {{ with $pager.Next }}<a href="{{ .URL }}">Older posts</a>{{ end }}
+</nav>
+{{- end }}
+{{ end }}

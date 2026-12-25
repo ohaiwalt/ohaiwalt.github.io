@@ -7,11 +7,9 @@ featured = ""
 featuredalt = ""
 featuredpath = ""
 linktitle = ""
-title = "about"
+title = "About Me"
 
 +++
-
-# About Me
 
 I'm Matthew Walter, a site reliability engineer working in NYC. Right now I'm at [Flatiron Health](https://flatiron.com) in an effort to improve cancer treatment.
 

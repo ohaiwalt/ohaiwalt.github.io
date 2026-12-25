@@ -1,9 +1,7 @@
 +++
-author = "Matthew Walter"
-categories = []
+title = "{{ replace .File.ContentBaseName "-" " " }}"
+date = {{ .Date }}
 description = ""
-linktitle = ""
-featured = ""
-featuredpath = ""
-featuredalt = ""
+tags = []
+draft = true
 +++

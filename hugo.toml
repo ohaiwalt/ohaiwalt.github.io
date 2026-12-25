@@ -1,0 +1,54 @@
+baseURL = "https://ohaiwalt.com/"
+locale = "en-us"
+title = "ohaiwalt"
+enableRobotsTXT = true
+# Publish posts dated later today or beyond. Use draft = true to hold one back.
+buildFuture = true
+
+[taxonomies]
+  tag = "tags"
+
+[pagination]
+  pagerSize = 20
+
+# Allow HTML in posts, such as video embeds.
+[markup.goldmark.renderer]
+  unsafe = true
+
+# Leave code in one colour, so it needs no colour theme.
+[markup.highlight]
+  noClasses = false
+
+[params]
+  author = "Matthew Walter"
+  tagline = "Internet person"
+  intro = "Site reliability engineer and former Navy sailor."
+  description = "Place for thoughts and personal branding"
+  photo = "/images/main/logo.png"
+  email = "ohaiwalt@gmail.com"
+
+[[menus.main]]
+  name = "Blog"
+  pageRef = "/blog"
+  weight = 1
+
+[[menus.main]]
+  name = "About"
+  pageRef = "/about"
+  weight = 2
+
+[[params.social]]
+  name = "GitHub"
+  url = "https://github.com/ohaiwalt"
+
+[[params.social]]
+  name = "LinkedIn"
+  url = "https://www.linkedin.com/in/ohaiwalt"
+
+[[params.social]]
+  name = "Instagram"
+  url = "https://www.instagram.com/ohaiwalt"
+
+[[params.social]]
+  name = "Twitter"
+  url = "https://twitter.com/ohaiwalt"
