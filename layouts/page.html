@@ -1,5 +1,6 @@
 {{ define "main" }}
 {{- $isPost := eq .Section "blog" }}
+{{- if and $isPost .Date.IsZero }}{{ errorf "%s has no date. Add one like: date = 2026-01-31T09:00:00-05:00" .File.Path }}{{ end }}
 <article class="wrap">
   <h1>{{ .Title }}</h1>
   {{- if $isPost }}

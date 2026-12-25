@@ -1,0 +1,1 @@
+<img src="{{ partial "local-url.html" (dict "page" .PageInner "url" .Destination) | safeURL }}" alt="{{ .PlainText }}"{{ with .Title }} title="{{ . }}"{{ end }} loading="lazy">

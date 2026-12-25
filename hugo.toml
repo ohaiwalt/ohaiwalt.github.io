@@ -2,12 +2,18 @@ baseURL = "https://ohaiwalt.com/"
 locale = "en-us"
 title = "ohaiwalt"
 enableRobotsTXT = true
+# Publish posts dated later today or beyond. Use draft = true to hold one back.
+buildFuture = true
 
 [taxonomies]
   tag = "tags"
 
 [pagination]
   pagerSize = 20
+
+# Allow HTML in posts, such as video embeds.
+[markup.goldmark.renderer]
+  unsafe = true
 
 [markup.highlight]
   style = "github-dark"

@@ -1,0 +1,17 @@
+{{- /* Resolve a link or image written in a post. Fails the build if it points at something missing on this site. */ -}}
+{{- $raw := .url -}}
+{{- $u := urls.Parse $raw -}}
+{{- $out := $raw -}}
+{{- if and (not $u.Scheme) (not $u.Host) $u.Path -}}
+  {{- $suffix := printf "%s%s" (cond (ne $u.RawQuery "") (print "?" $u.RawQuery) "") (cond (ne $u.Fragment "") (print "#" $u.Fragment) "") -}}
+  {{- $static := path.Join "static" $u.Path -}}
+  {{- $target := or (.page.Resources.Get $u.Path) (.page.GetPage $u.Path) -}}
+  {{- if $target -}}
+    {{- $out = print $target.RelPermalink $suffix -}}
+  {{- else if and (hasPrefix $u.Path "/") (fileExists $static) -}}
+    {{- $out = print ($u.Path | relURL) $suffix -}}
+  {{- else if not (in (slice "/index.xml" "/blog/index.xml") $u.Path) -}}
+    {{- errorf "%s points to %q, which does not exist on this site" .page.File.Path $raw -}}
+  {{- end -}}
+{{- end -}}
+{{- return $out -}}
