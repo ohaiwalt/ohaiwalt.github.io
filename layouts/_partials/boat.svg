@@ -1,0 +1,14 @@
+<svg viewBox="0 0 400 300" aria-hidden="true">
+  <path class="sun" d="M38 230a62 62 0 0 1 124 0z"/>
+  <path class="glint" d="M52 240h96l-8 4H62zM70 253h72l-10 4H78zM48 268h78l-12 5H60z"/>
+  <g transform="translate(262 238)">
+    <path class="sail" d="M11-49-70-45C-54-108-24-176 10-226z"/>
+    <path class="jib" d="M19-212 95-34 25-42C31-98 29-158 19-212z"/>
+    <path class="line" d="M14-229 101-25M14-229-88-19"/>
+    <path class="spar" d="M12-231h4v204h-4zM14-46-74-42v3l88-4z"/>
+    <path class="cabin" d="M-34-20-27-32 34-33 54-21z"/>
+    <path class="hull" d="M-91-19C-30-15 40-16 106-26 96-10 84-1 70 2H-74C-82-3-88-10-91-19z"/>
+    <path class="shade" d="M-86-9C-30-5 40-6 94-13 86-5 78 0 70 2H-74C-79-1-83-5-86-9z"/>
+    <path class="glint" d="M-96 3H92l-16 4H-70zM-50 14H60l-14 4h-78z"/>
+  </g>
+</svg>

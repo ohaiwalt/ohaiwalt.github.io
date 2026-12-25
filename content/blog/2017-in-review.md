@@ -32,7 +32,7 @@ type = "post"
 
 * Through a great friend, I was given the opportunity to volunteer and help organize [DevOpsDays NYC](https://www.devopsdays.org/events/2018-new-york-city/) for 2018. Organizing a conference wasn't anything I ever expected to be doing, but I'm incredibly grateful to be a small part of it.
 
-### What about 2018
+## What about 2018
 
 I'm going to look to better manage my time and priorities in 2018; I didn't do a great job of that in 2017. I'm going to look to set some goals, figure out a measurable and reasonable method for reaching them, and then budget my time appropriately with my other obligations.
 
@@ -40,16 +40,16 @@ Instead of resolutions, I'm going to use some primary themes, and try to connect
 
 Aside from my general themes, outlined below, I'm going to leave some room in my schedule to try to do some spontaneous things with my 5 year old daughter before she starts school for the first time in the fall. 
 
-#### Health
+### Health
 
 The first theme I'm going to pursue is *Health*. I realized it's been years since I regularly attended preventative medical and dental visits, and I'm going to make that a priority. To facilitate this, I'm going to set aside some time in January to find a primary care physician, dentist, optometrist, etc, and schedule all my appointments for this year.
 
-#### Writing words and code
+### Writing words and code
 
 The second theme is *Writing*. The more time I spend in engineering the more I realize that while there are a lot of technical problems, the most important problems are human. One of the best ways to hack human problems is through story. I want to improve both as a technical writer, and as a creative storyteller to communicate technical concepts to people in and outside of Engineering.
 
 Professionally, I end up doing a lot less coding than I'd like right now. I am going to focus on regularly writing code to keep my skills sharp and learn new technology this year. 
 
-#### Art
+### Art
 
 The third theme is *Art*. I saw the diagrams on [Christian Posta](https://twitter.com/christianposta)'s excellent [blog](http://blog.christianposta.com/microservices/application-network-functions-with-esbs-api-management-and-now-service-mesh/) and loved them so much I went out and bought an iPad to do similar things. In doing so, I found that I really enjoy digital art, though the last bit of intentional art I created was in high school. This is something I'd like to pursue as a pleasure this year. 

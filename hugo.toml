@@ -21,6 +21,7 @@ buildFuture = true
 [params]
   author = "Matthew Walter"
   tagline = "Internet person"
+  intro = "Site reliability engineer and former Navy sailor."
   description = "Place for thoughts and personal branding"
   photo = "/images/main/logo.png"
   email = "ohaiwalt@gmail.com"
