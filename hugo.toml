@@ -15,8 +15,9 @@ buildFuture = true
 [markup.goldmark.renderer]
   unsafe = true
 
+# Leave code in one colour, so it needs no colour theme.
 [markup.highlight]
-  style = "github-dark"
+  noClasses = false
 
 [params]
   author = "Matthew Walter"
