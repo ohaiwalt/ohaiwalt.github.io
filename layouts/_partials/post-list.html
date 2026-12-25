@@ -1,0 +1,14 @@
+{{- range .GroupByDate "2006" }}
+<section class="year">
+  <h2>{{ .Key }}</h2>
+  <ul>
+    {{- range .Pages }}
+    <li>
+      <a href="{{ .RelPermalink }}">{{ .Title }}</a>
+      <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "January 2" }}</time>
+      <p>{{ partial "description.html" . }}</p>
+    </li>
+    {{- end }}
+  </ul>
+</section>
+{{- end }}

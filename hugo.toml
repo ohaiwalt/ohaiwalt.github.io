@@ -1,0 +1,46 @@
+baseURL = "https://ohaiwalt.com/"
+locale = "en-us"
+title = "ohaiwalt"
+enableRobotsTXT = true
+
+[taxonomies]
+  tag = "tags"
+
+[pagination]
+  pagerSize = 20
+
+[markup.highlight]
+  style = "github-dark"
+
+[params]
+  author = "Matthew Walter"
+  tagline = "Internet person"
+  description = "Place for thoughts and personal branding"
+  photo = "/images/main/logo.png"
+  email = "ohaiwalt@gmail.com"
+
+[[menus.main]]
+  name = "Blog"
+  pageRef = "/blog"
+  weight = 1
+
+[[menus.main]]
+  name = "About"
+  pageRef = "/about"
+  weight = 2
+
+[[params.social]]
+  name = "GitHub"
+  url = "https://github.com/ohaiwalt"
+
+[[params.social]]
+  name = "LinkedIn"
+  url = "https://www.linkedin.com/in/ohaiwalt"
+
+[[params.social]]
+  name = "Instagram"
+  url = "https://www.instagram.com/ohaiwalt"
+
+[[params.social]]
+  name = "Twitter"
+  url = "https://twitter.com/ohaiwalt"

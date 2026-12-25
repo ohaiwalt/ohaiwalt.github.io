@@ -1,0 +1,28 @@
+{{ define "main" }}
+{{- $isPost := eq .Section "blog" }}
+<article class="wrap">
+  <h1>{{ .Title }}</h1>
+  {{- if $isPost }}
+  {{ partial "post-meta.html" . }}
+  {{- end }}
+  <div class="prose{{ if not $isPost }} about{{ end }}">
+    {{- if eq .RelPermalink ("about/" | relURL) }}
+    <img class="photo" src="{{ site.Params.photo | relURL }}" width="250" height="250" alt="{{ site.Params.author }}">
+    {{- end }}
+    {{ .Content }}
+  </div>
+  {{- with .GetTerms "tags" }}
+  <ul class="tags">
+    {{- range . }}
+    <li><a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a></li>
+    {{- end }}
+  </ul>
+  {{- end }}
+  {{- if and $isPost (or .PrevInSection .NextInSection) }}
+  <nav class="neighbours" aria-label="More posts">
+    {{ with .PrevInSection }}<a href="{{ .RelPermalink }}"><span>Older</span>{{ .Title }}</a>{{ end }}
+    {{ with .NextInSection }}<a class="next" href="{{ .RelPermalink }}"><span>Newer</span>{{ .Title }}</a>{{ end }}
+  </nav>
+  {{- end }}
+</article>
+{{ end }}

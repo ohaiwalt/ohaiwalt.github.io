@@ -1,0 +1,12 @@
+{{ define "main" }}
+<div class="wrap">
+  <h1>{{ .Title }}</h1>
+  <ul class="tags">
+    {{- range .Pages }}
+    <li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>
+    {{- else }}
+    <li>No tags yet.</li>
+    {{- end }}
+  </ul>
+</div>
+{{ end }}

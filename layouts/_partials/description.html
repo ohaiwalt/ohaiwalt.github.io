@@ -1,0 +1,3 @@
+{{- $d := .Description -}}
+{{- if and (not $d) .IsPage -}}{{- $d = .Summary | plainify | htmlUnescape | strings.TrimSpace | truncate 180 -}}{{- end -}}
+{{- return ($d | default site.Params.description) -}}
